@@ -1,0 +1,4 @@
+textblob
+pandas
+scikit-learn
+matplotlib
