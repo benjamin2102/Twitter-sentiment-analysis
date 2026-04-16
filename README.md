@@ -13,7 +13,7 @@ This project performs sentiment analysis on Twitter data using machine learning 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/Twitter_sentiment_analysis.git
+   git clone https://github.com/benjamin2102/Twitter_sentiment_analysis.git
    cd Twitter_sentiment_analysis
    ```
 
